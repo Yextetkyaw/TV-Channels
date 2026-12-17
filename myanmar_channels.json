@@ -1,0 +1,42 @@
+[
+  {
+    "name": "DVB TV [Geo-blocked]",
+    "url": "https://live-stream.dvb.no/hls/stream_src/index.m3u8",
+    "logo": "https://i.imgur.com/VdezHOv.png"
+  },
+  {
+    "name": "MRTV Hluttaw",
+    "url": "https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8",
+    "logo": "https://i.imgur.com/Gffq8ks.png"
+  },
+  {
+    "name": "MRTV",
+    "url": "https://mrtvott.com/cache/MRTV-HD/master.m3u8",
+    "logo": "https://i.imgur.com/uyv7oJH.png"
+  },
+  {
+    "name": "MRTV Entertainment",
+    "url": "https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8",
+    "logo": "https://i.imgur.com/c9q6oT0.png"
+  },
+  {
+    "name": "MRTV Farmer",
+    "url": "https://mrtvott.com/cache/MRTV-FARMER/master.m3u8",
+    "logo": "https://i.imgur.com/f4PWvrW.jpg"
+  },
+  {
+    "name": "MRTV News",
+    "url": "https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8",
+    "logo": "https://i.imgur.com/5eK8Bc4.png"
+  },
+  {
+    "name": "MRTV NRC",
+    "url": "https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8",
+    "logo": "https://i.imgur.com/5aLFslk.jpg"
+  },
+  {
+    "name": "MRTV Sports [Not 24/7]",
+    "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
+    "logo": "https://i.imgur.com/cFTR4kC.png"
+  }
+]
