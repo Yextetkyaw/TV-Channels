@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Documentary+",
+    "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
+    "logo": "https://i.imgur.com/x57klfS.png"
+  },
+  {
+    "name": "Fox Sports 1",
+    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+    "logo": "https://i.imgur.com/O9BapV9.png"
+  },
+  {
+    "name": "History (United States)",
+    "url": "http://212.5.144.156:8080/history/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_(2021).svg/500px-History_(2021).svg.png"
+  },
+  {
+    "name": "Fox (US) KSAZ-TV",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
+    "logo": "https://imgx.fubo.tv/station_logos/fox_c.png"
+  },
+  {
+    "name": "Red Bull TV",
+    "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
+    "logo": "https://i.postimg.cc/8c78JM28/image.png"
+  }
+]
