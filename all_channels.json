@@ -1,5 +1,5 @@
 {
-  "💫 animation_channels": [
+  "animation_channels": [
     {
       "name": "ADN TV+",
       "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
@@ -11,7 +11,7 @@
       "logo": "https://i.imgur.com/k8U0e0b.png"
     }
   ],
-  "🎭 comedy_channels": [
+  "comedy_channels": [
     {
       "name": "3Cat Plats bruts",
       "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
@@ -33,7 +33,7 @@
       "logo": "https://i.imgur.com/TOB9vmW.png"
     }
   ],
-  "🍳 cooking_channels": [
+  "cooking_channels": [
     {
       "name": "Bon appetit",
       "url": "https://bonappetit-samsung.amagi.tv/playlist.m3u8",
@@ -55,7 +55,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png"
     }
   ],
-  "🌍 documentary_channels": [
+  "documentary_channels": [
     {
       "name": "365 days TV",
       "url": "http://stream.mcquack.net/70/index.m3u8",
@@ -372,7 +372,7 @@
       "logo": "https://i.imgur.com/Vhv5gjN.png"
     }
   ],
-  "👶 kids_channels": [
+  "kids_channels": [
     {
       "name": "BabyFirst",
       "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
@@ -384,7 +384,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
     }
   ],
-  "🇰🇷 korea_channels": [
+  "korea_channels": [
     {
       "name": "ABN",
       "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8",
@@ -601,7 +601,7 @@
       "logo": "https://i.imgur.com/hfXjVJd.png"
     }
   ],
-  "🚗 motor_channels": [
+  "motor_channels": [
     {
       "name": "Canal Motor",
       "url": "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
@@ -658,7 +658,7 @@
       "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg"
     }
   ],
-  "🎬 movies_channels": [
+  "movies_channels": [
     {
       "name": "&TV International",
       "url": "https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8",
@@ -675,7 +675,7 @@
       "logo": "https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj"
     }
   ],
-  "🎙️ music_channels": [
+  "music_channels": [
     {
       "name": "4Kurd",
       "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
@@ -707,9 +707,9 @@
       "logo": "https://i.imgur.com/LctanF8.png"
     }
   ],
-  "🇲🇲 myanmar_channels": [
+  "myanmar_channels": [
     {
-      "name": "DVB TV [Geo-blocked]",
+      "name": "DVB TV",
       "url": "https://live-stream.dvb.no/hls/stream_src/index.m3u8",
       "logo": "https://i.imgur.com/VdezHOv.png"
     },
@@ -749,7 +749,7 @@
       "logo": "https://i.imgur.com/cFTR4kC.png"
     }
   ],
-  "📰 news_channels": [
+  "news_channels": [
     {
       "name": "4TV News",
       "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
@@ -761,7 +761,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png"
     }
   ],
-  "🌱 relax_channels": [
+  "relax_channels": [
     {
       "name": "Better Life Nature Channel",
       "url": "https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8",
@@ -778,7 +778,7 @@
       "logo": "https://i.imgur.com/fIi8o0C.png"
     }
   ],
-  "🎞️ series_channels": [
+  "series_channels": [
     {
       "name": "48 Hours",
       "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8",
@@ -795,7 +795,7 @@
       "logo": "https://i.imgur.com/HctHhLL.png"
     }
   ],
-  "⚽ sport_channels": [
+  "sport_channels": [
     {
       "name": "A Spor SD",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
